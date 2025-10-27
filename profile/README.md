@@ -1,7 +1,7 @@
 # Présentation de Bossons Futé 👋
 Une communauté de professionnels au service de la prévention
 
-# 🙋‍♀️ Nos missions : Renforcer la culture de prévention.
+# Nos missions : Renforcer la culture de prévention 🙋‍♀️
 Favoriser la collaboration entre les différents acteurs de la prévention.
 Animer le débat public et participe à l'analyse en prévention, santé et sécurité au travail.
 
